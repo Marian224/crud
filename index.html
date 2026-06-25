@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+    
+  </head>
+  <body>
+
+
+
+    <div class="dashboard-container">
+  <header class="main-header">
+    <h1>🚀 Інтерактивний CRUD Тренажер</h1>
+    <p>Взаємодія з JSONPlaceholder API в реальному часі</p>
+  </header>
+
+  <div class="card form-card">
+    <h2 id="form-title">✍️ Створити новий пост (POST)</h2>
+    <form id="post-form">
+      <input type="hidden" id="post-id">
+      
+      <div class="form-group">
+        <label for="post-author">Автор (Author):</label>
+        <input type="text" id="post-author" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="post-body">Вміст (Body):</label>
+        <textarea id="post-body" required rows="3"></textarea>
+      </div>
+      
+      <div class="button-group">
+        <button type="submit" id="submit-btn" class="btn btn-primary">Надіслати запит</button>
+        <button type="button" id="cancel-btn" class="btn btn-secondary hidden">Скасувати редагування</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="card feed-card">
+    <div class="feed-header">
+      <h2>📖 Стрічка постів (GET)</h2>
+      <button id="load-posts-btn" class="btn btn-success">Оновити стрічку</button>
+    </div>
+    
+    <div id="posts-container">
+      <p class="placeholder-text">Пости ще не завантажено. Натисніть "Оновити стрічку".</p>
+    </div>
+  </div>
+</div>
+
+
+
+    
+
+    <script src="./script.js"></script>
+  </body>
+</html>
